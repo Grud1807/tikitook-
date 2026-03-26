@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Квиз — TikTok и массовая культура</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html"><span class="brand-badge">T</span><span>TikTok / Массовая культура</span></a>
+      <nav class="nav-links">
+        <a class="nav-link" href="index.html">Главная</a>
+        <a class="nav-link" href="influence.html">Влияние</a>
+        <a class="nav-link" href="psychology.html">Психология</a>
+        <a class="nav-link active" href="quiz.html">Квиз</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container quiz-layout">
+      <div class="card reveal" style="padding: 24px;">
+        <div class="eyebrow">Финальный интерактив</div>
+        <h2 style="margin: 8px 0 14px; font-size: clamp(30px,4vw,52px); letter-spacing: -.04em;">Насколько заметно влияние ленты</h2>
+        <p class="muted">Этот квиз не ставит диагноз и не делит ответы на «правильные» и «неправильные». Он показывает, насколько короткий видеопоток уже встроился в привычки, сравнение себя и реакцию на тренды.</p>
+        <div class="cards-grid" style="grid-template-columns:1fr; gap:12px; margin-top:16px;">
+          <div class="card" style="box-shadow:none; background:rgba(255,255,255,.04);">
+            <small>Что учитывается</small>
+            <h3 style="margin-bottom:8px;">Реакция на тренды</h3>
+            <p class="muted">Как быстро хочется повторять увиденное, включаться в общий поток и перенимать форматы.</p>
+          </div>
+          <div class="card" style="box-shadow:none; background:rgba(255,255,255,.04);">
+            <small>Что ещё важно</small>
+            <h3 style="margin-bottom:8px;">Самооценка и внимание</h3>
+            <p class="muted">Насколько лента влияет на сравнение себя с другими и на способность удерживать длинный фокус.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="quiz-box reveal" data-quiz-root>
+        <div class="progress"><div class="progress-bar"></div></div>
+        <div class="eyebrow" data-step>Вопрос 1 из 5</div>
+        <div class="question" data-question></div>
+        <div class="answers" data-answers></div>
+        <div style="display:flex; gap:12px; margin-top:18px; flex-wrap:wrap;">
+          <button class="btn btn-primary" data-next>Дальше</button>
+          <button class="btn btn-secondary" data-restart>Пройти заново</button>
+        </div>
+        <div class="result-box" data-result>
+          <div class="eyebrow">Результат</div>
+          <h3 data-result-title style="margin:8px 0 10px; font-size:28px;"></h3>
+          <p class="muted" data-result-text></p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-card">
+      <div>Даже когда влияние незаметно, короткий формат всё равно меняет ритм внимания и привычные модели реакции.</div>
+      <a class="btn btn-ghost" href="index.html">Вернуться на главную</a>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

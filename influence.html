@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Влияние TikTok</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html"><span class="brand-badge">T</span><span>TikTok / Массовая культура</span></a>
+      <nav class="nav-links">
+        <a class="nav-link" href="index.html">Главная</a>
+        <a class="nav-link active" href="influence.html">Влияние</a>
+        <a class="nav-link" href="psychology.html">Психология</a>
+        <a class="nav-link" href="quiz.html">Квиз</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <div class="eyebrow">Интерактивное сравнение</div>
+          <h2>Как меняется восприятие под влиянием ленты</h2>
+        </div>
+        <p>Нажимай на переключатели и смотри, как одна и та же тема выглядит в двух режимах: как осмысленный выбор и как реакция на постоянный поток трендов.</p>
+      </div>
+
+      <div class="card reveal" data-switch-group>
+        <div class="switcher">
+          <button class="switch-btn active" data-target="mode-style">Стиль и образ</button>
+          <button class="switch-btn" data-target="mode-success">Успех и популярность</button>
+          <button class="switch-btn" data-target="mode-communication">Общение и язык</button>
+        </div>
+
+        <div id="mode-style" class="switch-panel active">
+          <div class="compare">
+            <div class="card">
+              <h3>Без давления ленты</h3>
+              <div class="score-row"><span>Выбор одежды</span><span class="score-tag score-high">по комфорту и вкусу</span></div>
+              <div class="score-row"><span>Самооценка</span><span class="score-tag score-high">зависит от себя</span></div>
+              <div class="score-row"><span>Сравнение</span><span class="score-tag score-mid">умеренное</span></div>
+            </div>
+            <div class="card">
+              <h3>Под влиянием ленты</h3>
+              <div class="score-row"><span>Выбор одежды</span><span class="score-tag score-low">по узнаваемому тренду</span></div>
+              <div class="score-row"><span>Самооценка</span><span class="score-tag score-low">через реакцию других</span></div>
+              <div class="score-row"><span>Сравнение</span><span class="score-tag score-low">постоянное</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div id="mode-success" class="switch-panel">
+          <div class="compare">
+            <div class="card">
+              <h3>Без давления ленты</h3>
+              <div class="score-row"><span>Успех</span><span class="score-tag score-high">через навыки и результат</span></div>
+              <div class="score-row"><span>Популярность</span><span class="score-tag score-mid">не самоцель</span></div>
+              <div class="score-row"><span>Темп</span><span class="score-tag score-high">долгий и устойчивый</span></div>
+            </div>
+            <div class="card">
+              <h3>Под влиянием ленты</h3>
+              <div class="score-row"><span>Успех</span><span class="score-tag score-low">через видимость и охваты</span></div>
+              <div class="score-row"><span>Популярность</span><span class="score-tag score-low">становится показателем ценности</span></div>
+              <div class="score-row"><span>Темп</span><span class="score-tag score-low">хочется быстро и сразу</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div id="mode-communication" class="switch-panel">
+          <div class="compare">
+            <div class="card">
+              <h3>Без давления ленты</h3>
+              <div class="score-row"><span>Речь</span><span class="score-tag score-high">индивидуальная</span></div>
+              <div class="score-row"><span>Общение</span><span class="score-tag score-high">дольше и глубже</span></div>
+              <div class="score-row"><span>Темы</span><span class="score-tag score-mid">не только тренды</span></div>
+            </div>
+            <div class="card">
+              <h3>Под влиянием ленты</h3>
+              <div class="score-row"><span>Речь</span><span class="score-tag score-low">мемы и шаблонные фразы</span></div>
+              <div class="score-row"><span>Общение</span><span class="score-tag score-low">коротко и быстро</span></div>
+              <div class="score-row"><span>Темы</span><span class="score-tag score-low">то, что сейчас в ленте</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-head reveal" style="margin-top: 26px;">
+        <div>
+          <div class="eyebrow">Карточки-перевороты</div>
+          <h2>Правда или иллюзия</h2>
+        </div>
+        <p>На лицевой стороне — то, как эффект выглядит в ленте. На обратной — что за этим обычно стоит.</p>
+      </div>
+
+      <div class="flip-grid">
+        <div class="flip-card reveal">
+          <div class="flip-inner">
+            <div class="flip-side">
+              <small>Иллюзия 01</small>
+              <h3>Все живут ярко и насыщенно</h3>
+              <p class="muted">Поток красивых кадров создаёт ощущение, что это повседневная норма.</p>
+              <button class="btn btn-secondary" data-flip>Показать обратную сторону</button>
+            </div>
+            <div class="flip-side flip-back">
+              <small>Реальность</small>
+              <h3>Показывается отбор, а не вся жизнь</h3>
+              <p class="muted">В ленту попадает короткий, отредактированный и самый яркий фрагмент, а не полная картина.</p>
+              <button class="btn btn-secondary" data-flip>Назад</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card reveal">
+          <div class="flip-inner">
+            <div class="flip-side">
+              <small>Иллюзия 02</small>
+              <h3>Популярность = ценность человека</h3>
+              <p class="muted">Просмотры и лайки выглядят как главный показатель значимости.</p>
+              <button class="btn btn-secondary" data-flip>Показать обратную сторону</button>
+            </div>
+            <div class="flip-side flip-back">
+              <small>Реальность</small>
+              <h3>Виральность и реальная ценность — не одно и то же</h3>
+              <p class="muted">Алгоритм продвигает реакцию и удержание внимания, а не глубину личности или качества.</p>
+              <button class="btn btn-secondary" data-flip>Назад</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card reveal">
+          <div class="flip-inner">
+            <div class="flip-side">
+              <small>Иллюзия 03</small>
+              <h3>Нужно постоянно успевать за трендами</h3>
+              <p class="muted">Кажется, что выпадение из потока делает человека «неактуальным».</p>
+              <button class="btn btn-secondary" data-flip>Показать обратную сторону</button>
+            </div>
+            <div class="flip-side flip-back">
+              <small>Реальность</small>
+              <h3>Тренды быстро проходят, а привычки остаются</h3>
+              <p class="muted">Частое реагирование на поток формирует стиль мышления, в котором важнее скорость, чем осознанность.</p>
+              <button class="btn btn-secondary" data-flip>Назад</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-card">
+      <div>Влияние массовой платформы проявляется не в одном ролике, а в постоянном повторении похожих сигналов.</div>
+      <a class="btn btn-ghost" href="psychology.html">Дальше: психология</a>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
